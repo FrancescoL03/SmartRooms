@@ -1,0 +1,607 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "split": "test",
+  "samples": [
+    {
+      "query": "Open up the tap at the kitchen sink please",
+      "expectedIntent": "KITCHEN_TAP_ON",
+      "category": "supported"
+    },
+    {
+      "query": "I enjoy reading history books",
+      "expectedIntent": "NONE",
+      "category": "unrelated"
+    },
+    {
+      "query": "I want the shower switched on",
+      "expectedIntent": "BATHROOM_SHOWER_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Can you open up the bathroom door",
+      "expectedIntent": "BATHROOM_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "Could you pull the living room door shut",
+      "expectedIntent": "LIVING_ROOM_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Set a timer for the oven",
+      "expectedIntent": "NONE",
+      "category": "unsupported"
+    },
+    {
+      "query": "Could you kill the flame on the burner",
+      "expectedIntent": "KITCHEN_STOVE_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "I want the lounge lights switched on",
+      "expectedIntent": "LIVING_ROOM_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Do not start the oven heating",
+      "expectedIntent": "NONE",
+      "category": "negation"
+    },
+    {
+      "query": "Shut the tap at the kitchen sink",
+      "expectedIntent": "KITCHEN_TAP_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "I want the lamps in the bedroom lit",
+      "expectedIntent": "BEDROOM_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Can you run the water in the bathroom basin",
+      "expectedIntent": "BATHROOM_TAP_ON",
+      "category": "supported"
+    },
+    {
+      "query": "I want the shower switched off",
+      "expectedIntent": "BATHROOM_SHOWER_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Please illuminate my sleeping room",
+      "expectedIntent": "BEDROOM_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Switch off the lamps",
+      "expectedIntent": "NONE",
+      "category": "ambiguous_or_multiple"
+    },
+    {
+      "query": "I want the office lights switched on",
+      "expectedIntent": "OFFICE_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Please kindle the candles in my bedroom",
+      "expectedIntent": "BEDROOM_CANDLES_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Push the door of the bathroom closed please",
+      "expectedIntent": "BATHROOM_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "I want the oven switched on",
+      "expectedIntent": "KITCHEN_OVEN_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Close the door for me",
+      "expectedIntent": "NONE",
+      "category": "ambiguous_or_multiple"
+    },
+    {
+      "query": "Can you close the entrance to the living room",
+      "expectedIntent": "LIVING_ROOM_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Can you light up the candles beside the bed",
+      "expectedIntent": "BEDROOM_CANDLES_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Get the lamps in the living room lit",
+      "expectedIntent": "LIVING_ROOM_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Can you turn the study screen on",
+      "expectedIntent": "OFFICE_MONITOR_ON",
+      "category": "supported"
+    },
+    {
+      "query": "I want the bedroom candle flames lit",
+      "expectedIntent": "BEDROOM_CANDLES_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Please do not open the study door",
+      "expectedIntent": "NONE",
+      "category": "negation"
+    },
+    {
+      "query": "Let me through the bedroom door by opening it",
+      "expectedIntent": "BEDROOM_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "Can you illuminate the living room",
+      "expectedIntent": "LIVING_ROOM_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Close the bedroom door and switch off the monitor",
+      "expectedIntent": "NONE",
+      "category": "ambiguous_or_multiple"
+    },
+    {
+      "query": "Open up the tap at the bathroom sink please",
+      "expectedIntent": "BATHROOM_TAP_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Push the door of the study closed",
+      "expectedIntent": "OFFICE_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "I want the entrance to the bedroom opened",
+      "expectedIntent": "BEDROOM_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "Turn on the air conditioner",
+      "expectedIntent": "NONE",
+      "category": "unsupported"
+    },
+    {
+      "query": "Kill the living room lights",
+      "expectedIntent": "LIVING_ROOM_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Push the door of the lounge closed",
+      "expectedIntent": "LIVING_ROOM_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Can you push open the bedroom door",
+      "expectedIntent": "BEDROOM_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "Do not close the living room door",
+      "expectedIntent": "NONE",
+      "category": "negation"
+    },
+    {
+      "query": "Can you cut off the flow at the kitchen sink",
+      "expectedIntent": "KITCHEN_TAP_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Can you get the oven heating",
+      "expectedIntent": "KITCHEN_OVEN_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Turn that off now",
+      "expectedIntent": "NONE",
+      "category": "ambiguous_or_multiple"
+    },
+    {
+      "query": "Open the entrance to the home office for me",
+      "expectedIntent": "OFFICE_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "I want the kitchen lights switched off",
+      "expectedIntent": "KITCHEN_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Could you fire up the cooktop",
+      "expectedIntent": "KITCHEN_STOVE_ON",
+      "category": "supported"
+    },
+    {
+      "query": "I want the office lamps turned off",
+      "expectedIntent": "OFFICE_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Could you cut the power to the oven",
+      "expectedIntent": "KITCHEN_OVEN_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "I want all the bedroom lamps switched off",
+      "expectedIntent": "BEDROOM_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Can you cut off the flow at the bathroom basin",
+      "expectedIntent": "BATHROOM_TAP_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Kill the lights in the bedroom",
+      "expectedIntent": "BEDROOM_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Stop the kitchen faucet water please",
+      "expectedIntent": "KITCHEN_TAP_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Can you power down the kitchen lamps",
+      "expectedIntent": "KITCHEN_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "I want the lounge lamps switched off",
+      "expectedIntent": "LIVING_ROOM_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Let me into the bathroom by opening its door",
+      "expectedIntent": "BATHROOM_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "Could you push open the bathroom door",
+      "expectedIntent": "BATHROOM_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "Could you pull the bedroom door shut",
+      "expectedIntent": "BEDROOM_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Start the faucet please",
+      "expectedIntent": "NONE",
+      "category": "ambiguous_or_multiple"
+    },
+    {
+      "query": "Write a poem about the sea",
+      "expectedIntent": "NONE",
+      "category": "unrelated"
+    },
+    {
+      "query": "Can you close the entrance to the bathroom",
+      "expectedIntent": "BATHROOM_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Get the desk display switched off",
+      "expectedIntent": "OFFICE_MONITOR_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Can you close the entrance to the office",
+      "expectedIntent": "OFFICE_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Close the shower tap to stop the water",
+      "expectedIntent": "BATHROOM_SHOWER_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Could you turn the lights off in the living room",
+      "expectedIntent": "LIVING_ROOM_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Could you pull the office door shut",
+      "expectedIntent": "OFFICE_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Get the desk display running",
+      "expectedIntent": "OFFICE_MONITOR_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Stop the bathroom faucet water please",
+      "expectedIntent": "BATHROOM_TAP_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Can you turn the oven off now",
+      "expectedIntent": "KITCHEN_OVEN_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Open the shower tap so the water flows",
+      "expectedIntent": "BATHROOM_SHOWER_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Could you start up the oven for me",
+      "expectedIntent": "KITCHEN_OVEN_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Kill the kitchen lights",
+      "expectedIntent": "KITCHEN_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Can you close the entrance to the bedroom",
+      "expectedIntent": "BEDROOM_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Can you open up the study door",
+      "expectedIntent": "OFFICE_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "I want the bathroom lighting turned off",
+      "expectedIntent": "BATHROOM_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Who invented the telephone",
+      "expectedIntent": "NONE",
+      "category": "unrelated"
+    },
+    {
+      "query": "Can you run the kitchen sink water",
+      "expectedIntent": "KITCHEN_TAP_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Can you stop the water coming out of the shower",
+      "expectedIntent": "BATHROOM_SHOWER_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Can you turn the kitchen stove on",
+      "expectedIntent": "KITCHEN_STOVE_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Brighten the kitchen for me",
+      "expectedIntent": "KITCHEN_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Put the kitchen lights on please",
+      "expectedIntent": "KITCHEN_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Can you get water coming out of the shower",
+      "expectedIntent": "BATHROOM_SHOWER_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Can you switch the bathroom lights off",
+      "expectedIntent": "BATHROOM_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Never switch on the kitchen burner",
+      "expectedIntent": "NONE",
+      "category": "negation"
+    },
+    {
+      "query": "Push the door of the bedroom closed please",
+      "expectedIntent": "BEDROOM_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Can you blow out the candles beside the bed",
+      "expectedIntent": "BEDROOM_CANDLES_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Move the desk monitor into the lounge",
+      "expectedIntent": "NONE",
+      "category": "unsupported"
+    },
+    {
+      "query": "Can you open up the lounge door",
+      "expectedIntent": "LIVING_ROOM_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "Can you switch the lighting in the office off",
+      "expectedIntent": "OFFICE_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Open the curtains in the bedroom",
+      "expectedIntent": "NONE",
+      "category": "unsupported"
+    },
+    {
+      "query": "Lock the bedroom door with a key",
+      "expectedIntent": "NONE",
+      "category": "unsupported"
+    },
+    {
+      "query": "Can you turn the lights on in the bathroom",
+      "expectedIntent": "BATHROOM_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Do not ignite the bedroom candles",
+      "expectedIntent": "NONE",
+      "category": "negation"
+    },
+    {
+      "query": "I need the bathroom lights switched on",
+      "expectedIntent": "BATHROOM_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Could you push the living room door open",
+      "expectedIntent": "LIVING_ROOM_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "Kill the lights in the study",
+      "expectedIntent": "OFFICE_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Get the lamps in the study lit",
+      "expectedIntent": "OFFICE_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Could you get the kitchen lights going",
+      "expectedIntent": "KITCHEN_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Kill the lights in the bathroom",
+      "expectedIntent": "BATHROOM_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Open the entrance to the living room for me",
+      "expectedIntent": "LIVING_ROOM_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "Start the dishwasher in the kitchen",
+      "expectedIntent": "NONE",
+      "category": "unsupported"
+    },
+    {
+      "query": "What is the weather forecast for Sunday",
+      "expectedIntent": "NONE",
+      "category": "unrelated"
+    },
+    {
+      "query": "I want the kitchen oven switched off",
+      "expectedIntent": "KITCHEN_OVEN_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Start the flow from the faucet in the kitchen",
+      "expectedIntent": "KITCHEN_TAP_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Please do not stop the bathroom tap",
+      "expectedIntent": "NONE",
+      "category": "negation"
+    },
+    {
+      "query": "I want the gas burner lit",
+      "expectedIntent": "KITCHEN_STOVE_ON",
+      "category": "supported"
+    },
+    {
+      "query": "I want the computer monitor in the office switched on",
+      "expectedIntent": "OFFICE_MONITOR_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Make sure the bedroom candles are no longer burning",
+      "expectedIntent": "BEDROOM_CANDLES_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Can you switch the bedroom lighting on",
+      "expectedIntent": "BEDROOM_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Can you turn the gas hob off",
+      "expectedIntent": "KITCHEN_STOVE_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "I want the bedroom candle flames extinguished",
+      "expectedIntent": "BEDROOM_CANDLES_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "I want the stove burner switched off",
+      "expectedIntent": "KITCHEN_STOVE_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Can you turn the computer monitor in the office off",
+      "expectedIntent": "OFFICE_MONITOR_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Can you illuminate the home office",
+      "expectedIntent": "OFFICE_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Tell me about penguins",
+      "expectedIntent": "NONE",
+      "category": "unrelated"
+    },
+    {
+      "query": "Turn on the bathroom lights and start the shower",
+      "expectedIntent": "NONE",
+      "category": "ambiguous_or_multiple"
+    },
+    {
+      "query": "Start the flow from the faucet in the bathroom",
+      "expectedIntent": "BATHROOM_TAP_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Shut my bathroom door for me",
+      "expectedIntent": "BATHROOM_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "I want the study screen powered off",
+      "expectedIntent": "OFFICE_MONITOR_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Please illuminate the bathroom",
+      "expectedIntent": "BATHROOM_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Can you solve this equation",
+      "expectedIntent": "NONE",
+      "category": "unrelated"
+    },
+    {
+      "query": "Shut the tap at the bathroom sink",
+      "expectedIntent": "BATHROOM_TAP_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Could you push the office door open",
+      "expectedIntent": "OFFICE_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "Darken the bedroom by turning the lights off",
+      "expectedIntent": "BEDROOM_LIGHTS_OFF",
+      "category": "supported"
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "intents": [
+    {
+      "id": "BEDROOM_LIGHTS_ON",
+      "room": "bedroom",
+      "target": "bedroom_lights",
+      "action": "TURN_ON",
+      "referenceSentences": [
+        "Turn on the bedroom lights",
+        "Light up the bedroom with the lamps",
+        "Activate the bedroom lighting",
+        "Switch the bedroom lamps on"
+      ]
+    },
+    {
+      "id": "BEDROOM_LIGHTS_OFF",
+      "room": "bedroom",
+      "target": "bedroom_lights",
+      "action": "TURN_OFF",
+      "referenceSentences": [
+        "Turn off the bedroom lights",
+        "Switch the bedroom lamps off",
+        "Deactivate the bedroom lighting",
+        "Put out the bedroom lamps"
+      ]
+    },
+    {
+      "id": "KITCHEN_LIGHTS_ON",
+      "room": "kitchen",
+      "target": "kitchen_lights",
+      "action": "TURN_ON",
+      "referenceSentences": [
+        "Turn on the kitchen lights",
+        "Light up the kitchen with the lamps",
+        "Activate the kitchen lighting",
+        "Switch the kitchen lamps on"
+      ]
+    },
+    {
+      "id": "BEDROOM_DOOR_OPEN",
+      "room": "bedroom",
+      "target": "bedroom_door",
+      "action": "OPEN",
+      "referenceSentences": [
+        "Open the bedroom door",
+        "Open the door to the bedroom",
+        "Swing the bedroom door open",
+        "Leave the bedroom door open"
+      ]
+    },
+    {
+      "id": "KITCHEN_LIGHTS_OFF",
+      "room": "kitchen",
+      "target": "kitchen_lights",
+      "action": "TURN_OFF",
+      "referenceSentences": [
+        "Turn off the kitchen lights",
+        "Switch the kitchen lamps off",
+        "Deactivate the kitchen lighting",
+        "Put out the kitchen lamps"
+      ]
+    },
+    {
+      "id": "OFFICE_LIGHTS_ON",
+      "room": "office",
+      "target": "office_lights",
+      "action": "TURN_ON",
+      "referenceSentences": [
+        "Turn on the office lights",
+        "Switch on the study lamps",
+        "Activate the office lighting",
+        "Light up the study with the lamps"
+      ]
+    },
+    {
+      "id": "OFFICE_LIGHTS_OFF",
+      "room": "office",
+      "target": "office_lights",
+      "action": "TURN_OFF",
+      "referenceSentences": [
+        "Turn off the office lights",
+        "Switch off the study lamps",
+        "Deactivate the office lighting",
+        "Put out the study lamps"
+      ]
+    },
+    {
+      "id": "BATHROOM_LIGHTS_ON",
+      "room": "bathroom",
+      "target": "bathroom_lights",
+      "action": "TURN_ON",
+      "referenceSentences": [
+        "Turn on the bathroom lights",
+        "Switch on the bathroom lamps",
+        "Activate the bathroom lighting",
+        "Light up the bathroom with the lamps"
+      ]
+    },
+    {
+      "id": "BATHROOM_LIGHTS_OFF",
+      "room": "bathroom",
+      "target": "bathroom_lights",
+      "action": "TURN_OFF",
+      "referenceSentences": [
+        "Turn off the bathroom lights",
+        "Switch off the bathroom lamps",
+        "Deactivate the bathroom lighting",
+        "Put out the bathroom lamps"
+      ]
+    },
+    {
+      "id": "LIVING_ROOM_LIGHTS_ON",
+      "room": "living_room",
+      "target": "living_room_lights",
+      "action": "TURN_ON",
+      "referenceSentences": [
+        "Turn on the living room lights",
+        "Switch on the lounge lamps",
+        "Activate the living room lighting",
+        "Light up the lounge with the lamps"
+      ]
+    },
+    {
+      "id": "LIVING_ROOM_LIGHTS_OFF",
+      "room": "living_room",
+      "target": "living_room_lights",
+      "action": "TURN_OFF",
+      "referenceSentences": [
+        "Turn off the living room lights",
+        "Switch off the lounge lamps",
+        "Deactivate the living room lighting",
+        "Put out the lounge lamps"
+      ]
+    },
+    {
+      "id": "BEDROOM_DOOR_CLOSE",
+      "room": "bedroom",
+      "target": "bedroom_door",
+      "action": "CLOSE",
+      "referenceSentences": [
+        "Close the bedroom door",
+        "Shut the door to the bedroom",
+        "Swing the bedroom door closed",
+        "Leave the bedroom door shut"
+      ]
+    },
+    {
+      "id": "OFFICE_DOOR_OPEN",
+      "room": "office",
+      "target": "office_door",
+      "action": "OPEN",
+      "referenceSentences": [
+        "Open the office door",
+        "Open the door to the study",
+        "Swing the office door open",
+        "Leave the study door open"
+      ]
+    },
+    {
+      "id": "OFFICE_DOOR_CLOSE",
+      "room": "office",
+      "target": "office_door",
+      "action": "CLOSE",
+      "referenceSentences": [
+        "Close the office door",
+        "Shut the door to the study",
+        "Swing the office door closed",
+        "Leave the study door shut"
+      ]
+    },
+    {
+      "id": "BATHROOM_DOOR_OPEN",
+      "room": "bathroom",
+      "target": "bathroom_door",
+      "action": "OPEN",
+      "referenceSentences": [
+        "Open the bathroom door",
+        "Open the door to the bathroom",
+        "Swing the bathroom door open",
+        "Leave the bathroom door open"
+      ]
+    },
+    {
+      "id": "BATHROOM_DOOR_CLOSE",
+      "room": "bathroom",
+      "target": "bathroom_door",
+      "action": "CLOSE",
+      "referenceSentences": [
+        "Close the bathroom door",
+        "Shut the door to the bathroom",
+        "Swing the bathroom door closed",
+        "Leave the bathroom door shut"
+      ]
+    },
+    {
+      "id": "LIVING_ROOM_DOOR_OPEN",
+      "room": "living_room",
+      "target": "living_room_door",
+      "action": "OPEN",
+      "referenceSentences": [
+        "Open the living room door",
+        "Open the door to the lounge",
+        "Swing the living room door open",
+        "Leave the lounge door open"
+      ]
+    },
+    {
+      "id": "LIVING_ROOM_DOOR_CLOSE",
+      "room": "living_room",
+      "target": "living_room_door",
+      "action": "CLOSE",
+      "referenceSentences": [
+        "Close the living room door",
+        "Shut the door to the lounge",
+        "Swing the living room door closed",
+        "Leave the lounge door shut"
+      ]
+    },
+    {
+      "id": "OFFICE_MONITOR_ON",
+      "room": "office",
+      "target": "office_monitor",
+      "action": "TURN_ON",
+      "referenceSentences": [
+        "Turn on the office monitor",
+        "Switch on the computer screen in the study",
+        "Power on the desk monitor",
+        "Activate the office display"
+      ]
+    },
+    {
+      "id": "OFFICE_MONITOR_OFF",
+      "room": "office",
+      "target": "office_monitor",
+      "action": "TURN_OFF",
+      "referenceSentences": [
+        "Turn off the office monitor",
+        "Switch off the computer screen in the study",
+        "Power off the desk monitor",
+        "Deactivate the office display"
+      ]
+    },
+    {
+      "id": "BEDROOM_CANDLES_ON",
+      "room": "bedroom",
+      "target": "bedroom_candles",
+      "action": "TURN_ON",
+      "referenceSentences": [
+        "Light the bedroom candles",
+        "Turn on the candles in the bedroom",
+        "Ignite the candles in the bedroom",
+        "Light the candles on the bedroom table"
+      ]
+    },
+    {
+      "id": "BEDROOM_CANDLES_OFF",
+      "room": "bedroom",
+      "target": "bedroom_candles",
+      "action": "TURN_OFF",
+      "referenceSentences": [
+        "Extinguish the bedroom candles",
+        "Turn off the candles in the bedroom",
+        "Blow out the bedroom candles",
+        "Put out the candles on the bedroom table"
+      ]
+    },
+    {
+      "id": "KITCHEN_OVEN_ON",
+      "room": "kitchen",
+      "target": "kitchen_oven",
+      "action": "TURN_ON",
+      "referenceSentences": [
+        "Turn on the oven",
+        "Switch the oven on",
+        "Start the kitchen oven",
+        "Activate the oven"
+      ]
+    },
+    {
+      "id": "KITCHEN_OVEN_OFF",
+      "room": "kitchen",
+      "target": "kitchen_oven",
+      "action": "TURN_OFF",
+      "referenceSentences": [
+        "Turn off the oven",
+        "Switch the oven off",
+        "Stop the kitchen oven",
+        "Deactivate the oven"
+      ]
+    },
+    {
+      "id": "KITCHEN_STOVE_ON",
+      "room": "kitchen",
+      "target": "kitchen_stove",
+      "action": "TURN_ON",
+      "referenceSentences": [
+        "Turn on the stove",
+        "Light the kitchen burner",
+        "Switch on the cooktop",
+        "Ignite the stove burner"
+      ]
+    },
+    {
+      "id": "KITCHEN_STOVE_OFF",
+      "room": "kitchen",
+      "target": "kitchen_stove",
+      "action": "TURN_OFF",
+      "referenceSentences": [
+        "Turn off the stove",
+        "Extinguish the kitchen burner",
+        "Switch off the cooktop",
+        "Put out the stove flame"
+      ]
+    },
+    {
+      "id": "KITCHEN_TAP_ON",
+      "room": "kitchen",
+      "target": "kitchen_tap",
+      "action": "TURN_ON",
+      "referenceSentences": [
+        "Turn on the kitchen tap",
+        "Open the kitchen faucet",
+        "Start the water in the kitchen sink",
+        "Let the water run from the kitchen tap"
+      ]
+    },
+    {
+      "id": "KITCHEN_TAP_OFF",
+      "room": "kitchen",
+      "target": "kitchen_tap",
+      "action": "TURN_OFF",
+      "referenceSentences": [
+        "Turn off the kitchen tap",
+        "Close the kitchen faucet",
+        "Stop the water in the kitchen sink",
+        "Shut off the water from the kitchen tap"
+      ]
+    },
+    {
+      "id": "BATHROOM_TAP_ON",
+      "room": "bathroom",
+      "target": "bathroom_tap",
+      "action": "TURN_ON",
+      "referenceSentences": [
+        "Turn on the bathroom tap",
+        "Open the bathroom faucet",
+        "Start the water in the bathroom sink",
+        "Let the water run from the bathroom tap"
+      ]
+    },
+    {
+      "id": "BATHROOM_TAP_OFF",
+      "room": "bathroom",
+      "target": "bathroom_tap",
+      "action": "TURN_OFF",
+      "referenceSentences": [
+        "Turn off the bathroom tap",
+        "Close the bathroom faucet",
+        "Stop the water in the bathroom sink",
+        "Shut off the water from the bathroom tap"
+      ]
+    },
+    {
+      "id": "BATHROOM_SHOWER_ON",
+      "room": "bathroom",
+      "target": "bathroom_shower",
+      "action": "TURN_ON",
+      "referenceSentences": [
+        "Turn on the shower",
+        "Start the shower water",
+        "Switch on the bathroom shower",
+        "Let the water flow from the showerhead"
+      ]
+    },
+    {
+      "id": "BATHROOM_SHOWER_OFF",
+      "room": "bathroom",
+      "target": "bathroom_shower",
+      "action": "TURN_OFF",
+      "referenceSentences": [
+        "Turn off the shower",
+        "Stop the shower water",
+        "Switch off the bathroom shower",
+        "Stop the water flowing from the showerhead"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "split": "validation",
+  "samples": [
+    {
+      "query": "I want the bathroom sink tap closed",
+      "expectedIntent": "BATHROOM_TAP_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Cut off the flow from the showerhead",
+      "expectedIntent": "BATHROOM_SHOWER_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "I want the living room entrance opened",
+      "expectedIntent": "LIVING_ROOM_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "Could you pull the bathroom door shut",
+      "expectedIntent": "BATHROOM_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Cut the power to the living room lighting",
+      "expectedIntent": "LIVING_ROOM_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Please shut my office door",
+      "expectedIntent": "OFFICE_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Please stop the oven heating",
+      "expectedIntent": "KITCHEN_OVEN_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Explain how a rainbow forms",
+      "expectedIntent": "NONE",
+      "category": "unrelated"
+    },
+    {
+      "query": "Cut the power to the bathroom lamps",
+      "expectedIntent": "BATHROOM_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "What is the capital of Canada",
+      "expectedIntent": "NONE",
+      "category": "unrelated"
+    },
+    {
+      "query": "Snuff out the candles in my bedroom",
+      "expectedIntent": "BEDROOM_CANDLES_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Get the bedroom lamps working",
+      "expectedIntent": "BEDROOM_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Do not light the bedroom candles",
+      "expectedIntent": "NONE",
+      "category": "negation"
+    },
+    {
+      "query": "Please get the shower running",
+      "expectedIntent": "BATHROOM_SHOWER_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Please get water flowing from the bathroom faucet",
+      "expectedIntent": "BATHROOM_TAP_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Please power up the office screen",
+      "expectedIntent": "OFFICE_MONITOR_ON",
+      "category": "supported"
+    },
+    {
+      "query": "I am hungry for a sandwich",
+      "expectedIntent": "NONE",
+      "category": "unrelated"
+    },
+    {
+      "query": "Wake up the monitor in the study",
+      "expectedIntent": "OFFICE_MONITOR_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Please get water flowing from the kitchen faucet",
+      "expectedIntent": "KITCHEN_TAP_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Get the oven running for baking",
+      "expectedIntent": "KITCHEN_OVEN_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Turn on the washing machine",
+      "expectedIntent": "NONE",
+      "category": "unsupported"
+    },
+    {
+      "query": "Could you get the bedroom door opened",
+      "expectedIntent": "BEDROOM_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "Open the door please",
+      "expectedIntent": "NONE",
+      "category": "ambiguous_or_multiple"
+    },
+    {
+      "query": "Brighten up the study for work",
+      "expectedIntent": "OFFICE_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Could you get the bedroom candles burning",
+      "expectedIntent": "BEDROOM_CANDLES_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Do not start the shower",
+      "expectedIntent": "NONE",
+      "category": "negation"
+    },
+    {
+      "query": "Set the bedroom candle wicks alight",
+      "expectedIntent": "BEDROOM_CANDLES_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Please stop the bathroom faucet running",
+      "expectedIntent": "BATHROOM_TAP_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Please pull open the lounge door",
+      "expectedIntent": "LIVING_ROOM_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "I want the kitchen sink tap closed",
+      "expectedIntent": "KITCHEN_TAP_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Please power down the screen in the study",
+      "expectedIntent": "OFFICE_MONITOR_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Turn off the bedroom lights and light the candles",
+      "expectedIntent": "NONE",
+      "category": "ambiguous_or_multiple"
+    },
+    {
+      "query": "Please stop the bedroom candles burning",
+      "expectedIntent": "BEDROOM_CANDLES_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Never open the bathroom door",
+      "expectedIntent": "NONE",
+      "category": "negation"
+    },
+    {
+      "query": "Could you brighten the bathroom",
+      "expectedIntent": "BATHROOM_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "I want the bedroom door closed",
+      "expectedIntent": "BEDROOM_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Make the lounge dark by turning the lamps off",
+      "expectedIntent": "LIVING_ROOM_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Switch on the television in the living room",
+      "expectedIntent": "NONE",
+      "category": "unsupported"
+    },
+    {
+      "query": "Please stop the flame on the hob",
+      "expectedIntent": "KITCHEN_STOVE_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Start the flame on the kitchen hob",
+      "expectedIntent": "KITCHEN_STOVE_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Please stop the kitchen lighting",
+      "expectedIntent": "KITCHEN_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Please shut my living room door",
+      "expectedIntent": "LIVING_ROOM_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Open the refrigerator door",
+      "expectedIntent": "NONE",
+      "category": "unsupported"
+    },
+    {
+      "query": "Make the bedroom dark for sleeping",
+      "expectedIntent": "BEDROOM_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Brighten the lounge for me",
+      "expectedIntent": "LIVING_ROOM_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Put the office monitor to sleep",
+      "expectedIntent": "OFFICE_MONITOR_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Shut down the oven for me",
+      "expectedIntent": "KITCHEN_OVEN_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Please shut my bedroom door",
+      "expectedIntent": "BEDROOM_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Start the flow from the showerhead",
+      "expectedIntent": "BATHROOM_SHOWER_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Please pull open the study door",
+      "expectedIntent": "OFFICE_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "Please power up the kitchen lamps",
+      "expectedIntent": "KITCHEN_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Make the kitchen dark by switching off its lamps",
+      "expectedIntent": "KITCHEN_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "How far away is the moon",
+      "expectedIntent": "NONE",
+      "category": "unrelated"
+    },
+    {
+      "query": "Please shut down the shower",
+      "expectedIntent": "BATHROOM_SHOWER_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Do not turn off the office monitor",
+      "expectedIntent": "NONE",
+      "category": "negation"
+    },
+    {
+      "query": "Please power up the lights in the office",
+      "expectedIntent": "OFFICE_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Switch it on please",
+      "expectedIntent": "NONE",
+      "category": "ambiguous_or_multiple"
+    },
+    {
+      "query": "Please pull the bedroom door open",
+      "expectedIntent": "BEDROOM_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "Set the oven to two hundred degrees",
+      "expectedIntent": "NONE",
+      "category": "unsupported"
+    },
+    {
+      "query": "Please power up the kitchen oven",
+      "expectedIntent": "KITCHEN_OVEN_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Make the study dark by turning the lamps off",
+      "expectedIntent": "OFFICE_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Shut down the kitchen cooktop",
+      "expectedIntent": "KITCHEN_STOVE_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Please get the stove burner burning",
+      "expectedIntent": "KITCHEN_STOVE_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Could you brighten the bedroom",
+      "expectedIntent": "BEDROOM_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Switch the water off",
+      "expectedIntent": "NONE",
+      "category": "ambiguous_or_multiple"
+    },
+    {
+      "query": "I want the bathroom sink tap opened",
+      "expectedIntent": "BATHROOM_TAP_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Turn the lights on",
+      "expectedIntent": "NONE",
+      "category": "ambiguous_or_multiple"
+    },
+    {
+      "query": "I want the kitchen sink tap opened",
+      "expectedIntent": "KITCHEN_TAP_ON",
+      "category": "supported"
+    },
+    {
+      "query": "I want the office entrance opened",
+      "expectedIntent": "OFFICE_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "Move the office chair to the kitchen",
+      "expectedIntent": "NONE",
+      "category": "unsupported"
+    },
+    {
+      "query": "Tell me a funny joke",
+      "expectedIntent": "NONE",
+      "category": "unrelated"
+    },
+    {
+      "query": "I want the entrance to the bathroom opened",
+      "expectedIntent": "BATHROOM_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "I want the study door closed",
+      "expectedIntent": "OFFICE_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Please do not switch off the kitchen lights",
+      "expectedIntent": "NONE",
+      "category": "negation"
+    },
+    {
+      "query": "Turn on the oven and open the office door",
+      "expectedIntent": "NONE",
+      "category": "ambiguous_or_multiple"
+    },
+    {
+      "query": "I want the kitchen to be well lit",
+      "expectedIntent": "KITCHEN_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Please stop the kitchen faucet running",
+      "expectedIntent": "KITCHEN_TAP_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Dim the bedroom lights to half brightness",
+      "expectedIntent": "NONE",
+      "category": "unsupported"
+    },
+    {
+      "query": "Please power down the office lights",
+      "expectedIntent": "OFFICE_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "What time does the train leave",
+      "expectedIntent": "NONE",
+      "category": "unrelated"
+    },
+    {
+      "query": "Get the bathroom lamps lit",
+      "expectedIntent": "BATHROOM_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Please power up the living room lamps",
+      "expectedIntent": "LIVING_ROOM_LIGHTS_ON",
+      "category": "supported"
+    },
+    {
+      "query": "Please pull the bathroom door open",
+      "expectedIntent": "BATHROOM_DOOR_OPEN",
+      "category": "supported"
+    },
+    {
+      "query": "I want the bathroom door closed",
+      "expectedIntent": "BATHROOM_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "I want the lounge door closed",
+      "expectedIntent": "LIVING_ROOM_DOOR_CLOSE",
+      "category": "supported"
+    },
+    {
+      "query": "Please cut the power to the bedroom lights",
+      "expectedIntent": "BEDROOM_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Please darken the bathroom by switching off the lights",
+      "expectedIntent": "BATHROOM_LIGHTS_OFF",
+      "category": "supported"
+    },
+    {
+      "query": "Please avoid lighting the stove burner",
+      "expectedIntent": "NONE",
+      "category": "negation"
+    }
+  ]
+}
